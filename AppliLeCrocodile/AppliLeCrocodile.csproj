@@ -5,11 +5,13 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PictureSharpImplicitUsings>false</PictureSharpImplicitUsings>
   </PropertyGroup>
   
   <ItemGroup>
     <ProjectReference Include="../../AppliLeCrocodileServer/LeCrocodile.Reviews.Contracts/LeCrocodile.Reviews.Contracts.csproj" />
-    <AvaloniaResource Include="Assets\**" />
+    <AvaloniaResource Include="Assets\**" Exclude="Assets\Images\Cocktails\**" />
   </ItemGroup>
 
   <ItemGroup>
@@ -20,5 +22,14 @@
       <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
     </PackageReference>
     <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="PictureSharp" GeneratePathProperty="true" />
+    <PackageReference Include="PictureSharp.Jxl" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="$(PkgPictureSharp)\LICENSE;$(PkgPictureSharp)\THIRD-PARTY-NOTICES.txt"
+                      LogicalName="Licenses.PictureSharp.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(PkgPictureSharp_Jxl)\LICENSE;$(PkgPictureSharp_Jxl)\THIRD-PARTY-NOTICES.txt"
+                      LogicalName="Licenses.PictureSharp.Jxl.%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

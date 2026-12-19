@@ -2,21 +2,14 @@ namespace AppliLeCrocodile.Models;
 
 public sealed class Cocktail : IEquatable<Cocktail>
 {
-    public Cocktail(
-        string nameId,
-        string imagePath,
-        IReadOnlyList<string> ingredientNameIds,
-        string description = "")
+    public Cocktail(string nameId, IReadOnlyList<string> ingredientNameIds, string description = "")
     {
         NameId = nameId;
-        ImagePath = imagePath;
         IngredientNameIds = ingredientNameIds;
         Description = description;
     }
 
     public string NameId { get; }
-
-    public string ImagePath { get; }
 
     public IReadOnlyList<string> IngredientNameIds { get; }
 

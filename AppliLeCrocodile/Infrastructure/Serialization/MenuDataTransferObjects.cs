@@ -14,8 +14,9 @@ internal sealed class CocktailDto
     [JsonPropertyName("nameID")]
     public string NameId { get; init; } = string.Empty;
 
+    // Soft drinks and fruit juice recipes still use this field in their shared JSON schema.
     [JsonPropertyName("imagePath")]
-    public string ImagePath { get; init; } = string.Empty;
+    public string? ImagePath { get; init; }
 
     [JsonPropertyName("ingredientsNameID")]
     public string[] IngredientNameIds { get; init; } = [];

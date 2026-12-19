@@ -314,7 +314,6 @@ public sealed class CocktailManager : ICocktailManager
     {
         return file.Cocktails.Select(cocktail => new Cocktail(
             cocktail.NameId,
-            cocktail.ImagePath,
             Array.AsReadOnly(cocktail.IngredientNameIds.ToArray()),
             cocktail.Description)).ToArray();
     }

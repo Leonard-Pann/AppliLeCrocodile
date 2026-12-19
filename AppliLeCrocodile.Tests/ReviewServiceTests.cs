@@ -17,6 +17,7 @@ internal static class ReviewServiceTests
     public static async Task<int> RunAsync()
     {
         await VerifyIdentityAsync();
+        await VerifyApplicationEndpointAsync();
         await VerifyHttpServiceAsync();
         return assertions;
     }
@@ -57,6 +58,27 @@ internal static class ReviewServiceTests
         }
     }
 
+    private static async Task VerifyApplicationEndpointAsync()
+    {
+        Uri? target = null;
+        using StubHandler handler = new StubHandler(request =>
+        {
+            target = request.RequestUri;
+            return Task.FromResult(JsonResponse(new AppCompatibility("1.0.0")));
+        });
+        using HttpClient client = new HttpClient(handler);
+        FixedIdentity identity = new FixedIdentity(Guid.NewGuid());
+        SettingsReader settings = new SettingsReader("https://reviews.example/prefix/");
+        CocktailApiClient api = CocktailApiClient.CreateForApplication(client, identity, settings);
+        await new HttpCocktailReviewService(api).GetCompatibilityAsync(default);
+#if DEBUG
+        const string expected = "http://127.0.0.1:7443/api/v1/compatibility";
+#else
+        const string expected = "https://reviews.example/prefix/api/v1/compatibility";
+#endif
+        Check(target?.GetLeftPart(UriPartial.Path) == expected, "The application uses the endpoint for its build configuration.");
+    }
+
     private static async Task VerifyHttpServiceAsync()
     {
         Guid installationId = Guid.NewGuid();
@@ -94,7 +116,7 @@ internal static class ReviewServiceTests
         });
         using HttpClient client = new HttpClient(handler);
         HttpCocktailReviewService service = new HttpCocktailReviewService(
-            client, identity, new SettingsReader("https://reviews.example/"));
+            new CocktailApiClient(client, identity, new SettingsReader("https://reviews.example/")));
         IReadOnlyDictionary<string, ReviewSummary> summaries = await service.GetSummariesAsync(["ABBAYE", "ACAPULCO"], default);
         Check(summaries["ABBAYE"].TotalCount == 123 && summaries["ABBAYE"].AverageRating == 3.75,
             "The client uses the API's complete rating aggregate.");
@@ -128,7 +150,7 @@ internal static class ReviewServiceTests
         });
         using HttpClient retryClient = new HttpClient(retryHandler);
         HttpCocktailReviewService retryService = new HttpCocktailReviewService(
-            retryClient, identity, new SettingsReader("https://reviews.example/"));
+            new CocktailApiClient(retryClient, identity, new SettingsReader("https://reviews.example/")));
         await retryService.GetSummariesAsync(["ABBAYE"], default);
         Check(attempts == 2, "The client retries a rate-limit rejection after the advertised delay.");
 
@@ -136,7 +158,7 @@ internal static class ReviewServiceTests
             _ => Task.FromResult(new HttpResponseMessage(HttpStatusCode.InternalServerError)));
         using HttpClient failureClient = new HttpClient(failureHandler);
         HttpCocktailReviewService failingService = new HttpCocktailReviewService(
-            failureClient, identity, new SettingsReader("https://reviews.example/"));
+            new CocktailApiClient(failureClient, identity, new SettingsReader("https://reviews.example/")));
         bool submissionFailed = false;
         try
         {
@@ -149,7 +171,7 @@ internal static class ReviewServiceTests
 
         Check(submissionFailed, "A failed server response cannot be reported as a successful submission.");
         HttpCocktailReviewService insecureService = new HttpCocktailReviewService(
-            failureClient, identity, new SettingsReader("http://reviews.example/"));
+            new CocktailApiClient(failureClient, identity, new SettingsReader("http://reviews.example/")));
         bool insecureRejected = false;
         try
         {

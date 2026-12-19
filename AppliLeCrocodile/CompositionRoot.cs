@@ -39,8 +39,16 @@ internal static class CompositionRoot
         IFavoriteCocktailStore favoriteStore = new LocalFavoriteCocktailStore(favoritesPath);
         string identityPath = Path.Combine(Path.GetDirectoryName(favoritesPath)!, "installation-id.txt");
         IInstallationIdentity identity = new LocalInstallationIdentity(identityPath);
-        ICocktailReviewService reviewService = new HttpCocktailReviewService(ReviewHttpClient, identity, assetReader);
-        ICocktailImageLoader imageLoader = new AssetCocktailImageLoader();
+        CocktailApiClient api = CocktailApiClient.CreateForApplication(ReviewHttpClient, identity, assetReader);
+        ICocktailReviewService reviewService = new HttpCocktailReviewService(api);
+        string cacheRoot = OperatingSystem.IsAndroid() || OperatingSystem.IsIOS()
+            ? Path.GetTempPath()
+            : Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+        string photoDirectory = Path.Combine(cacheRoot, "LeCrocodile", "CocktailPhotos");
+#if DEBUG
+        photoDirectory = Path.Combine(photoDirectory, "Debug");
+#endif
+        ICocktailImageLoader imageLoader = new HttpCocktailImageLoader(api, photoDirectory, TimeProvider.System);
         string reviewerNamePath = Path.Combine(Path.GetDirectoryName(favoritesPath)!, "reviewer-name.json");
         IReviewerNameStore reviewerNameStore = new LocalReviewerNameStore(reviewerNamePath);
         return new MainViewModel(

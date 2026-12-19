@@ -4,5 +4,5 @@ namespace AppliLeCrocodile.Services;
 
 public interface ICocktailImageLoader
 {
-    Task<Bitmap?> LoadAsync(string imagePath, CancellationToken cancellationToken);
+    Task<Bitmap?> LoadAsync(string cocktailId, CancellationToken cancellationToken);
 }

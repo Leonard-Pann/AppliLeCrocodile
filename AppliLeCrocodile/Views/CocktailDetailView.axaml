@@ -31,12 +31,26 @@
                     <Border Height="230" Background="{StaticResource CrocodileTint}" CornerRadius="8" ClipToBounds="True">
                         <Grid>
                             <Image Source="{Binding Image}" Stretch="UniformToFill" AutomationProperties.Name="{Binding Name}" />
+                            <StackPanel IsVisible="{Binding IsLoadingImage}" HorizontalAlignment="Center"
+                                        VerticalAlignment="Center" Spacing="12">
+                                <ProgressBar Width="120" IsIndeterminate="True" Foreground="{StaticResource CrocodileGreen}"
+                                             AutomationProperties.Name="Chargement de la photo" />
+                                <TextBlock Text="Chargement de la photo…" Foreground="{StaticResource MenuMuted}" />
+                            </StackPanel>
                             <StackPanel IsVisible="{Binding HasNoImage}" HorizontalAlignment="Center" VerticalAlignment="Center"
                                         Spacing="12">
                                 <Border Width="88" Height="88" CornerRadius="8" ClipToBounds="True" HorizontalAlignment="Center">
                                     <Image Source="/Assets/Images/ico.png" Stretch="Uniform" />
                                 </Border>
                                 <TextBlock Text="Photo à venir" Foreground="{StaticResource MenuMuted}" TextAlignment="Center" />
+                            </StackPanel>
+                            <StackPanel IsVisible="{Binding HasImageError}" VerticalAlignment="Center" Margin="12" Spacing="10">
+                                <Path Data="M2,2 L18,18 M2,18 L18,2" Width="22" Height="22" Stretch="Uniform"
+                                      HorizontalAlignment="Center" Stroke="#9B3025" StrokeThickness="2.5" />
+                                <TextBlock Text="{Binding ImageErrorMessage}" Foreground="#9B3025" TextWrapping="Wrap"
+                                           TextAlignment="Center" />
+                                <Button Content="Réessayer" Command="{Binding LoadImageCommand}" HorizontalAlignment="Center"
+                                        Classes="primary" MinHeight="48" AutomationProperties.Name="Réessayer de charger la photo" />
                             </StackPanel>
                         </Grid>
                     </Border>

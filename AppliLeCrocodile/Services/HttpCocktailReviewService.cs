@@ -1,30 +1,14 @@
-using System.Net;
 using System.Net.Http;
 using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
-using AppliLeCrocodile.Infrastructure.Assets;
 using AppliLeCrocodile.Infrastructure.Serialization;
 using AppliLeCrocodile.Models;
 using LeCrocodile.Reviews.Contracts;
 
 namespace AppliLeCrocodile.Services;
 
-public sealed class HttpCocktailReviewService : ICocktailReviewService
+public sealed class HttpCocktailReviewService(CocktailApiClient api) : ICocktailReviewService
 {
-    private readonly HttpClient client;
-    private readonly IInstallationIdentity identity;
-    private readonly IAssetReader assetReader;
-    private readonly SemaphoreSlim requestGate = new SemaphoreSlim(1, 1);
-    private Uri? baseUri;
-    private DateTimeOffset nextRequestAt;
-
-    public HttpCocktailReviewService(HttpClient client, IInstallationIdentity identity, IAssetReader assetReader)
-    {
-        this.client = client;
-        this.identity = identity;
-        this.assetReader = assetReader;
-    }
-
     public bool IsDemo => false;
 
     public async Task<IReadOnlyDictionary<string, int>> GetAlcoholLevelsAsync(CancellationToken cancellationToken)
@@ -108,78 +92,13 @@ public sealed class HttpCocktailReviewService : ICocktailReviewService
     private Task<T> SendAsync<T>(
         HttpMethod method, string path, byte[]? body, JsonTypeInfo<T> typeInfo, CancellationToken cancellationToken)
     {
-        return Task.Run(async () =>
+        return api.SendAsync(method, path, body, "application/json", async (response, token) =>
         {
-            using CancellationTokenSource timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-            timeout.CancelAfter(TimeSpan.FromSeconds(30));
-            return await SendCoreAsync(method, path, body, typeInfo, timeout.Token).ConfigureAwait(false);
+            response.EnsureSuccessStatusCode();
+            await response.Content.LoadIntoBufferAsync(1024 * 1024, token).ConfigureAwait(false);
+            await using Stream stream = await response.Content.ReadAsStreamAsync(token).ConfigureAwait(false);
+            T? result = await JsonSerializer.DeserializeAsync(stream, typeInfo, token).ConfigureAwait(false);
+            return result ?? throw new InvalidDataException("The review API returned an empty JSON response.");
         }, cancellationToken);
-    }
-
-    private async Task<T> SendCoreAsync<T>(
-        HttpMethod method, string path, byte[]? body, JsonTypeInfo<T> typeInfo, CancellationToken cancellationToken)
-    {
-        Guid userId = await identity.GetOrCreateAsync(cancellationToken).ConfigureAwait(false);
-        await requestGate.WaitAsync(cancellationToken).ConfigureAwait(false);
-        try
-        {
-            if (baseUri is null)
-            {
-                string json = await assetReader.ReadTextAsync("Assets/Configuration/reviews-api.json", cancellationToken)
-                    .ConfigureAwait(false);
-                ReviewApiSettings? settings = await Task.Run(() => JsonSerializer.Deserialize(
-                    json, ReviewApiJsonContext.Default.ReviewApiSettings), cancellationToken).ConfigureAwait(false);
-                if (!Uri.TryCreate(settings?.BaseUrl, UriKind.Absolute, out Uri? configuredUri)
-                    || configuredUri.Scheme != Uri.UriSchemeHttps || configuredUri.Query.Length > 0
-                    || configuredUri.Fragment.Length > 0 || configuredUri.UserInfo.Length > 0)
-                {
-                    throw new InvalidDataException(
-                        "The review API base URL must be an absolute HTTPS URL without credentials or query.");
-                }
-
-                baseUri = new Uri(configuredUri.AbsoluteUri.TrimEnd('/') + "/");
-            }
-
-            string separator = path.Contains('?') ? "&" : "?";
-            Uri uri = new Uri(baseUri, $"{path}{separator}userId={userId:D}");
-            for (int attempt = 0; attempt < 2; attempt++)
-            {
-                TimeSpan delay = nextRequestAt - DateTimeOffset.UtcNow;
-                if (delay > TimeSpan.Zero)
-                {
-                    await Task.Delay(delay, cancellationToken).ConfigureAwait(false);
-                }
-
-                using HttpRequestMessage request = new HttpRequestMessage(method, uri);
-                request.Headers.Accept.ParseAdd("application/json");
-                if (body is not null)
-                {
-                    request.Content = new ByteArrayContent(body);
-                    request.Content.Headers.ContentType = new System.Net.Http.Headers.MediaTypeHeaderValue("application/json");
-                }
-
-                nextRequestAt = DateTimeOffset.UtcNow.AddMilliseconds(220);
-                using HttpResponseMessage response = await client.SendAsync(
-                    request, HttpCompletionOption.ResponseHeadersRead, cancellationToken).ConfigureAwait(false);
-                if (attempt == 0 && response.StatusCode is HttpStatusCode.TooManyRequests or HttpStatusCode.ServiceUnavailable)
-                {
-                    TimeSpan retryDelay = response.Headers.RetryAfter?.Delta ?? TimeSpan.FromSeconds(1);
-                    nextRequestAt = DateTimeOffset.UtcNow.Add(TimeSpan.FromSeconds(Math.Clamp(retryDelay.TotalSeconds, 1, 5)));
-                    continue;
-                }
-
-                response.EnsureSuccessStatusCode();
-                await response.Content.LoadIntoBufferAsync(1024 * 1024, cancellationToken).ConfigureAwait(false);
-                await using Stream stream = await response.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
-                T? result = await JsonSerializer.DeserializeAsync(stream, typeInfo, cancellationToken).ConfigureAwait(false);
-                return result ?? throw new InvalidDataException("The review API returned an empty JSON response.");
-            }
-
-            throw new HttpRequestException("The review API request could not be completed.");
-        }
-        finally
-        {
-            requestGate.Release();
-        }
     }
 }

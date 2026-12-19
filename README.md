@@ -15,9 +15,26 @@ selected alcohol levels are alternatives, while a cocktail must contain every se
 Favorites and a minimum average rating can further restrict results. Rating sorting retains alphabetical order for ties.
 Reset clears search and all filters without removing saved favorites.
 
-`AppliLeCrocodile/Assets/Save/cocktails.json` now requires `alcoholLevel`: `1` (low), `2` (medium), or `3` (strong).
-The initial values are random placeholders for manual correction. An optional `description` string supplies the detail text.
-Photos are resolved under `Assets/Images/Cocktails/` using `imagePath`; missing photos show a placeholder.
+`AppliLeCrocodile/Assets/Save/cocktails.json` keeps the menu available offline, including ingredients and optional descriptions.
+Alcohol levels come from server votes.
+
+### Cocktail photos
+
+Deploy the updated API before distributing the app. The backend owns `LeCrocodile.Reviews.Api/Assets/assets.json`
+and `Assets/Images/Cocktails/`. Photo changes require no mobile build. The mobile app excludes the old photo folder.
+
+Opening a detail first checks the disk cache for its cocktail. A successful download is stored in its original
+compressed format after decoding. For seven days from download, opening the same photo also works offline.
+Reading it never extends its lifetime. On the next access, an expired or damaged file is discarded and fetched again.
+The phone can reclaim cache space earlier. A storage failure still allows the current photo to be displayed.
+
+On a cache miss the app requests `GET /api/v1/cocktails/{id}/photo?userId={uuid}` with the same installation ID as reviews.
+HTTP 200 returns JPEG XL or JPEG. The client limits the encoded response to 16 MiB and decodes at a target width
+of 900 pixels. An unreadable JXL triggers one JPEG-only request. HTTP 204 keeps the “Photo à venir” placeholder.
+Network, server and image errors display a separate retry button. Closing the detail cancels the request.
+Missing photos and errors are never cached. Reviews refresh independently of the photo cache.
+
+### Favorites and reviews
 
 Favorites are stored in `LeCrocodile/favorites.json` under the platform's local application data directory.
 Writes are asynchronous and replace the file atomically. Invalid existing files are reported instead of overwritten.
@@ -27,14 +44,13 @@ opens, when the user refreshes it, and after a successful submission. Comments l
 and the rating filters always use the aggregate of all reviews. The catalogue fetches lightweight summaries at startup.
 `DemoCocktailReviewService` remains available for tests and explicit demonstrations only.
 
-Set `baseUrl` in `AppliLeCrocodile/Assets/Configuration/reviews-api.json` before building the application.
-The default `https://localhost:7443/` is for Desktop development on the server computer. On a phone, localhost means
-the phone itself: use the server's reachable DNS name and a certificate trusted by Android/iOS. Certificate validation
-is enabled and redirects are refused. No cleartext or certificate-validation bypass is included.
+Release builds use `baseUrl` in `AppliLeCrocodile/Assets/Configuration/reviews-api.json`.
+Photos and reviews share that HTTPS endpoint. Use a reachable DNS name and a certificate trusted by Android/iOS.
+Certificate validation is enabled and redirects are refused.
 
 The backend and its Windows setup guide are in the sibling `../AppliLeCrocodileServer` directory.
 Keep both directories beside one another: the application references its `LeCrocodile.Reviews.Contracts` project,
-which targets .NET 10 for compatibility with the mobile projects. The API itself targets .NET 11.
+which targets .NET 10 together with the API and mobile projects.
 
 The detail view opens a comment form with a nickname, a 1–5 star selector, and a comment.
 `IReviewerNameStore` persists only the nickname in `LeCrocodile/reviewer-name.json` under local application data.
@@ -46,10 +62,32 @@ Sending another review for the same cocktail updates that installation's previou
 The server returns HTTP 429 with `Retry-After` when an IP exceeds five accepted requests in a rolling second.
 The client spaces its own requests and performs one bounded retry for HTTP 429/503. Offline failures preserve the menu.
 
+## Local Desktop testing
+
+Debug builds use `http://127.0.0.1:7443/` for all API calls, with no fallback to production.
+Loopback refers to the machine running the client. For a test on the Docker Desktop host, run these commands
+from the application repository in PowerShell.
+
+```powershell
+docker compose -f ..\AppliLeCrocodileServer\compose.yaml up -d --build reviews
+Invoke-RestMethod http://127.0.0.1:7443/health
+dotnet run --project AppliLeCrocodile.Desktop -c Debug
+```
+
+Compose publishes port 7443 on all host IPv4 interfaces. The Debug client connects through loopback.
+After editing the backend photos or manifest, rebuild the container with the first command.
+Debug uses a separate seven-day photo cache. To see replacements immediately on Windows, close the app and
+clear only `%LOCALAPPDATA%\LeCrocodile\CocktailPhotos\Debug`.
+
+## Android release
+
+Follow the [signed Android App Bundle instructions](Deployment/Android.md) to build the Google Play package.
+
 ## Regression checks
 
-The dependency-free regression executable checks real menu data, ordering, combined filters, navigation,
-reviews, favorite persistence, concurrent saves, and storage failures:
+The regression executable checks real menu data, ordering, combined filters, navigation, photo decoding with
+headless Avalonia and Skia, offline photo access, expiration, concurrent requests, reviews, favorite persistence,
+concurrent saves, and storage failures.
 
 ```powershell
 dotnet run --project AppliLeCrocodile.Tests -c Release

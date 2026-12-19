@@ -2,7 +2,6 @@
     "cocktails": [
         {
             "nameID": "ABBAYE",
-            "imagePath": "abbaye.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "ORANGE",
@@ -11,7 +10,6 @@
         },
         {
             "nameID": "ACAPULCO",
-            "imagePath": "acapulco.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "RHUM",
@@ -21,7 +19,6 @@
         },
         {
             "nameID": "ACCROCHE_COEUR",
-            "imagePath": "accroche_coeur.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CANNELLE",
                 "CHAMPAGNE"
@@ -29,7 +26,6 @@
         },
         {
             "nameID": "AFFREUX_JOJO",
-            "imagePath": "affreux_jojo.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CAFE",
                 "COGNAC",
@@ -40,7 +36,6 @@
         },
         {
             "nameID": "AHURI",
-            "imagePath": "ahuri.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CAFE",
                 "KIRSCH",
@@ -49,7 +44,6 @@
         },
         {
             "nameID": "ALASKA",
-            "imagePath": "alaska.jpg",
             "ingredientsNameID": [
                 "CHARTREUSE",
                 "VODKA",
@@ -58,7 +52,6 @@
         },
         {
             "nameID": "ALCHIMISTE",
-            "imagePath": "alchimiste.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "ANANAS",
@@ -67,7 +60,6 @@
         },
         {
             "nameID": "ALEXANDRA",
-            "imagePath": "alexandra.jpg",
             "ingredientsNameID": [
                 "COGNAC",
                 "CREME_DE_CACAO",
@@ -76,7 +68,6 @@
         },
         {
             "nameID": "ALIBI",
-            "imagePath": "alibi.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "COINTREAU",
@@ -86,7 +77,6 @@
         },
         {
             "nameID": "ALTA_MIRA",
-            "imagePath": "alta_mira.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "CACHACA",
@@ -96,7 +86,6 @@
         },
         {
             "nameID": "AMBASSADOR",
-            "imagePath": "ambassador.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "ORANGE",
@@ -105,7 +94,6 @@
         },
         {
             "nameID": "AMERICAN_LEGION",
-            "imagePath": "american_legion.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "COINTREAU",
@@ -115,7 +103,6 @@
         },
         {
             "nameID": "AMERICANO",
-            "imagePath": "americano.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CINZANO",
@@ -125,7 +112,6 @@
         },
         {
             "nameID": "AMOUREUX_TIMIDE",
-            "imagePath": "amoureux_timide.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MUROISE",
                 "CHAMPAGNE"
@@ -133,7 +119,6 @@
         },
         {
             "nameID": "ANE_DE_BURIDAN",
-            "imagePath": "ane_de_buridan.jpg",
             "ingredientsNameID": [
                 "PISCO",
                 "CITRON",
@@ -142,7 +127,6 @@
         },
         {
             "nameID": "ANGEVINE",
-            "imagePath": "angevine.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "ABRICOT"
@@ -150,7 +134,6 @@
         },
         {
             "nameID": "ANTIDOTE",
-            "imagePath": "antidote.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "CREME_DE_CACAO",
@@ -160,7 +143,6 @@
         },
         {
             "nameID": "APACHE",
-            "imagePath": "apache.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_CANNELLE",
@@ -169,7 +151,6 @@
         },
         {
             "nameID": "AURORE",
-            "imagePath": "aurore.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DE_MANDARINE",
@@ -178,7 +159,6 @@
         },
         {
             "nameID": "BABICOCO",
-            "imagePath": "babicoco.jpg",
             "ingredientsNameID": [
                 "BATIDA_DE_COCO",
                 "ANANAS"
@@ -186,7 +166,6 @@
         },
         {
             "nameID": "BACARDI",
-            "imagePath": "bacardi.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CITRON",
@@ -196,7 +175,6 @@
         },
         {
             "nameID": "BACHI_BOUZOUK",
-            "imagePath": "bachi_bouzouk.jpg",
             "ingredientsNameID": [
                 "CHARTREUSE_VERTE",
                 "COINTREAU",
@@ -206,7 +184,6 @@
         },
         {
             "nameID": "BAGUENAUDE",
-            "imagePath": "baguenaude.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MYRTILLE",
                 "POMME",
@@ -215,7 +192,6 @@
         },
         {
             "nameID": "BALALAIKA",
-            "imagePath": "balalaika.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "COINTREAU",
@@ -224,7 +200,6 @@
         },
         {
             "nameID": "BALLET_RUSSE",
-            "imagePath": "ballet_russe.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CREME_DE_CASSIS",
@@ -233,7 +208,6 @@
         },
         {
             "nameID": "BANANA_COW",
-            "imagePath": "banana_cow.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_BANANE",
                 "MALIBU",
@@ -243,7 +217,6 @@
         },
         {
             "nameID": "BANDIT_D'HONNEUR",
-            "imagePath": "bandit_d'honneur.jpg",
             "ingredientsNameID": [
                 "COGNAC",
                 "LIQUEUR_DE_CAFE",
@@ -253,7 +226,6 @@
         },
         {
             "nameID": "BAOBAB",
-            "imagePath": "baobab.jpg",
             "ingredientsNameID": [
                 "CHARTREUSE",
                 "VODKA"
@@ -261,7 +233,6 @@
         },
         {
             "nameID": "BARAKA",
-            "imagePath": "baraka.jpg",
             "ingredientsNameID": [
                 "MALIBU",
                 "PAMPLEMOUSSE"
@@ -269,7 +240,6 @@
         },
         {
             "nameID": "BASKARIA",
-            "imagePath": "baskaria.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "LIQUEUR_DABRICOT",
@@ -278,7 +248,6 @@
         },
         {
             "nameID": "BATIDA",
-            "imagePath": "batida.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "CITRON",
@@ -288,7 +257,6 @@
         },
         {
             "nameID": "BATIDINHA",
-            "imagePath": "batidinha.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "CITRON",
@@ -297,7 +265,6 @@
         },
         {
             "nameID": "BEBER_PARA_VIVIR",
-            "imagePath": "beber_para_vivir.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MURE",
                 "TRIPLE_SEC",
@@ -307,7 +274,6 @@
         },
         {
             "nameID": "BENI_OUI_OUI",
-            "imagePath": "beni_oui_oui.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "LIQUEUR_DE_CANNELLE",
@@ -316,7 +282,6 @@
         },
         {
             "nameID": "BEGUIN",
-            "imagePath": "beguin.jpg",
             "ingredientsNameID": [
                 "CREME_DE_ROSE",
                 "LIQUEUR_DE_VIOLETTE",
@@ -325,7 +290,6 @@
         },
         {
             "nameID": "BIG_DANE",
-            "imagePath": "big_dane.jpg",
             "ingredientsNameID": [
                 "AQUAVIT",
                 "PAMPLEMOUSSE",
@@ -334,7 +298,6 @@
         },
         {
             "nameID": "BLACKSON",
-            "imagePath": "blackson.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "MARIE_BRIZARD",
@@ -344,7 +307,6 @@
         },
         {
             "nameID": "BLOODY_MARY",
-            "imagePath": "bloody_mary.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "TOMATE",
@@ -355,7 +317,6 @@
         },
         {
             "nameID": "BLUE_HAWAIAN",
-            "imagePath": "blue_hawaian.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CURACAO_BLEU",
@@ -365,7 +326,6 @@
         },
         {
             "nameID": "BLUE_LAGOON",
-            "imagePath": "blue_lagoon.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "GIN",
@@ -375,7 +335,6 @@
         },
         {
             "nameID": "BOHEME",
-            "imagePath": "boheme.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "CREME_DE_POIRE_WILLIAM",
@@ -384,7 +343,6 @@
         },
         {
             "nameID": "BOISSON_DES_ILES",
-            "imagePath": "boisson_des_iles.jpg",
             "ingredientsNameID": [
                 "MALIBU",
                 "ANANAS"
@@ -392,7 +350,6 @@
         },
         {
             "nameID": "BOOTLEGGER",
-            "imagePath": "bootlegger.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "FRAISE",
@@ -402,7 +359,6 @@
         },
         {
             "nameID": "BOUGON",
-            "imagePath": "bougon.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_BANANE",
@@ -411,7 +367,6 @@
         },
         {
             "nameID": "BOUTE_EN_TRAIN",
-            "imagePath": "boute_en_train.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CREME_DE_PECHE_DE_VIGNE",
@@ -420,7 +375,6 @@
         },
         {
             "nameID": "BOUTON_D'OR",
-            "imagePath": "bouton_d'or.jpg",
             "ingredientsNameID": [
                 "BOURBON",
                 "ABRICOT"
@@ -428,7 +382,6 @@
         },
         {
             "nameID": "BRIGAND",
-            "imagePath": "brigand.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_MANDARINE",
@@ -438,7 +391,6 @@
         },
         {
             "nameID": "BRULE_POURPOINT",
-            "imagePath": "brule_pourpoint.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CHATAIGNE",
                 "VODKA",
@@ -447,7 +399,6 @@
         },
         {
             "nameID": "CABOCHARD",
-            "imagePath": "cabochard.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "TRIPLE_SEC",
@@ -457,7 +408,6 @@
         },
         {
             "nameID": "CABOTIN",
-            "imagePath": "cabotin.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MURE",
                 "CANNEBERGE",
@@ -466,7 +416,6 @@
         },
         {
             "nameID": "CAIMAN_I",
-            "imagePath": "caiman_i.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_WHISKY",
                 "WHISKY",
@@ -475,7 +424,6 @@
         },
         {
             "nameID": "CAIMAN_II",
-            "imagePath": "caiman_ii.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_BOURBON",
                 "BOURBON",
@@ -484,7 +432,6 @@
         },
         {
             "nameID": "CAIPIRISSIMA",
-            "imagePath": "caipirissima.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CITRON",
@@ -494,7 +441,6 @@
         },
         {
             "nameID": "CAMOUFLET",
-            "imagePath": "camouflet.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "GIN",
@@ -503,7 +449,6 @@
         },
         {
             "nameID": "CAMPARI_GIN",
-            "imagePath": "campari_gin.jpg",
             "ingredientsNameID": [
                 "CAMPARI",
                 "GIN",
@@ -512,7 +457,6 @@
         },
         {
             "nameID": "CANULAR",
-            "imagePath": "canular.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DANANAS",
                 "CREME_DE_CACAO",
@@ -521,7 +465,6 @@
         },
         {
             "nameID": "CAPHARNAUM",
-            "imagePath": "capharnaum.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DANANAS",
@@ -531,7 +474,6 @@
         },
         {
             "nameID": "CARACAS_NIGHT",
-            "imagePath": "caracas_night.jpg",
             "ingredientsNameID": [
                 "KIRSCH",
                 "CHERRY",
@@ -540,7 +482,6 @@
         },
         {
             "nameID": "CARDINAL",
-            "imagePath": "cardinal.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "VERMOUTH",
@@ -549,7 +490,6 @@
         },
         {
             "nameID": "CARIOCA",
-            "imagePath": "carioca.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "CITRON_VERT",
@@ -558,7 +498,6 @@
         },
         {
             "nameID": "CASSE_COU",
-            "imagePath": "casse_cou.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "CREME_DE_MYRTILLE",
@@ -568,7 +507,6 @@
         },
         {
             "nameID": "CHANTACO",
-            "imagePath": "chantaco.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "ORANGE",
@@ -579,7 +517,6 @@
         },
         {
             "nameID": "CHARABIA",
-            "imagePath": "charabia.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DABRICOT",
                 "NOYAU_DE_POISSY",
@@ -588,7 +525,6 @@
         },
         {
             "nameID": "CHALOUPEE",
-            "imagePath": "chaloupee.jpg",
             "ingredientsNameID": [
                 "RHUM_CUBAIN",
                 "LIQUEUR_DE_MELON",
@@ -598,7 +534,6 @@
         },
         {
             "nameID": "CHARANOVA",
-            "imagePath": "charanova.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "COINTREAU",
@@ -608,7 +543,6 @@
         },
         {
             "nameID": "CHARENTAISE",
-            "imagePath": "charentaise.jpg",
             "ingredientsNameID": [
                 "GRAND_MARNIER",
                 "ABRICOT"
@@ -616,7 +550,6 @@
         },
         {
             "nameID": "CHARIVARI",
-            "imagePath": "charivari.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "TRIPLE_SEC",
@@ -625,7 +558,6 @@
         },
         {
             "nameID": "CHARLES_HENRY",
-            "imagePath": "charles_henry.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "TRIPLE_SEC",
@@ -634,7 +566,6 @@
         },
         {
             "nameID": "CHAT_BOTTE",
-            "imagePath": "chat_botte.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "LIQUEUR_DE_MANGUE",
@@ -643,7 +574,6 @@
         },
         {
             "nameID": "CHAUDRON_DU_DIABLE",
-            "imagePath": "chaudron_du_diable.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "PIPPERMINT_DOUX",
@@ -652,7 +582,6 @@
         },
         {
             "nameID": "CHEMIN_DE_DAMAS",
-            "imagePath": "chemin_de_damas.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "NOYAU_DE_POISSY",
@@ -661,7 +590,6 @@
         },
         {
             "nameID": "CHENAPAN",
-            "imagePath": "chenapan.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANGUE",
                 "MARACUJA",
@@ -670,7 +598,6 @@
         },
         {
             "nameID": "CHERUBIN",
-            "imagePath": "cherubin.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "LIQUEUR_DE_MARACUJA",
@@ -680,7 +607,6 @@
         },
         {
             "nameID": "CHICANO",
-            "imagePath": "chicano.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "LIQUEUR_DE_KIWI",
@@ -690,7 +616,6 @@
         },
         {
             "nameID": "CHIMERE",
-            "imagePath": "chimere.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "ABSINTHE"
@@ -698,7 +623,6 @@
         },
         {
             "nameID": "CHOCOLAT_COINTREAU",
-            "imagePath": "chocolat_cointreau.jpg",
             "ingredientsNameID": [
                 "CHOCOLAT",
                 "COINTREAU",
@@ -707,7 +631,6 @@
         },
         {
             "nameID": "CIBOULETTE",
-            "imagePath": "ciboulette.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "TRIPLE_SEC",
@@ -718,7 +641,6 @@
         },
         {
             "nameID": "CIEL_DE_PROVENCE",
-            "imagePath": "ciel_de_provence.jpg",
             "ingredientsNameID": [
                 "CURACAO_BLEU",
                 "CHAMPAGNE"
@@ -726,7 +648,6 @@
         },
         {
             "nameID": "CIGALE",
-            "imagePath": "cigale.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CHATAIGNE",
                 "PIPPERMINT",
@@ -735,7 +656,6 @@
         },
         {
             "nameID": "CLARIDGE",
-            "imagePath": "claridge.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "VERMOUTH_DRY",
@@ -745,7 +665,6 @@
         },
         {
             "nameID": "CLE_DES_CHAMPS",
-            "imagePath": "cle_des_champs.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_POMME_VERTE",
@@ -755,7 +674,6 @@
         },
         {
             "nameID": "CLOU_ROUILLE",
-            "imagePath": "clou_rouille.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_WHISKY",
                 "WHISKY"
@@ -763,7 +681,6 @@
         },
         {
             "nameID": "CONQUISTADOR",
-            "imagePath": "conquistador.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "TRIPLE_SEC",
@@ -773,7 +690,6 @@
         },
         {
             "nameID": "CONSUL_DO_BRASIL",
-            "imagePath": "consul_do_brasil.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_MARACUJA",
@@ -783,7 +699,6 @@
         },
         {
             "nameID": "COQUELICOT_COCKTAIL",
-            "imagePath": "coquelicot.jpg",
             "ingredientsNameID": [
                 "MARIE_BRIZARD",
                 "COINTREAU",
@@ -793,7 +708,6 @@
         },
         {
             "nameID": "COQ_EN_PATE",
-            "imagePath": "coq_en_pate.jpg",
             "ingredientsNameID": [
                 "EAU_DE_VIE_DE_POIRE_WILLIAM",
                 "LIQUEUR_DE_POIRE_WILLIAM",
@@ -802,7 +716,6 @@
         },
         {
             "nameID": "CORDE_AU_COU",
-            "imagePath": "corde_au_cou.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_PASTEQUE",
@@ -811,7 +724,6 @@
         },
         {
             "nameID": "CROQUE_MITAINE",
-            "imagePath": "croque_mitaine.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_LITCHI",
@@ -821,7 +733,6 @@
         },
         {
             "nameID": "CROCODILE",
-            "imagePath": "crocodile.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "GUIGNOLET",
@@ -832,7 +743,6 @@
         },
         {
             "nameID": "CUPIDON",
-            "imagePath": "cupidon.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CACAO",
                 "VODKA",
@@ -842,7 +752,6 @@
         },
         {
             "nameID": "DAIKIRI",
-            "imagePath": "daikiri.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CITRON",
@@ -851,7 +760,6 @@
         },
         {
             "nameID": "DAIKIRI_ORANGE",
-            "imagePath": "daikiri_orange.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "ORANGE",
@@ -860,7 +768,6 @@
         },
         {
             "nameID": "DANDY",
-            "imagePath": "dandy.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_KIWI",
                 "MARACUJA"
@@ -868,7 +775,6 @@
         },
         {
             "nameID": "DESPERADO",
-            "imagePath": "desperado.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_FRAISE",
                 "MEZCAL",
@@ -877,7 +783,6 @@
         },
         {
             "nameID": "DEGONFLE",
-            "imagePath": "degonfle.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_FRAISE",
                 "FRAISE",
@@ -886,7 +791,6 @@
         },
         {
             "nameID": "DJAHDIEUF",
-            "imagePath": "djahdieuf.jpg",
             "ingredientsNameID": [
                 "RHUM_BRUN",
                 "LIQUEUR_DE_MANGUE",
@@ -895,7 +799,6 @@
         },
         {
             "nameID": "DON_DU_CIEL",
-            "imagePath": "don_du_ciel.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_FRAMBOISE",
                 "CITRON",
@@ -904,7 +807,6 @@
         },
         {
             "nameID": "DOUCEUR_EXOTIQUE",
-            "imagePath": "douceur_exotique.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "MANGUE",
@@ -915,7 +817,6 @@
         },
         {
             "nameID": "DOUX_REVEUR",
-            "imagePath": "doux_reveur.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DABRICOT",
@@ -925,7 +826,6 @@
         },
         {
             "nameID": "DRAGON_VERT",
-            "imagePath": "dragon_vert.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "PIPPERMINT_DOUX",
@@ -934,7 +834,6 @@
         },
         {
             "nameID": "DUR_A_CUIRE",
-            "imagePath": "dur_a_cuire.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "CREME_DE_MYRTILLE",
@@ -944,7 +843,6 @@
         },
         {
             "nameID": "ELIXIR",
-            "imagePath": "elixir.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CREME_DE_MURE",
@@ -953,7 +851,6 @@
         },
         {
             "nameID": "EMBRUME",
-            "imagePath": "embrume.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "POMME",
@@ -962,7 +859,6 @@
         },
         {
             "nameID": "ENFANT_GATE",
-            "imagePath": "enfant_gate.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_MANGUE",
@@ -973,7 +869,6 @@
         },
         {
             "nameID": "ENTOURLOUPE",
-            "imagePath": "entourloupe.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POMME_VERTE",
                 "CALVADOS",
@@ -982,7 +877,6 @@
         },
         {
             "nameID": "ESCALE",
-            "imagePath": "escale.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "AQUAVIT",
@@ -992,7 +886,6 @@
         },
         {
             "nameID": "ESCOGRIFFE",
-            "imagePath": "escogriffe.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "LIQUEUR_DE_CITRON",
@@ -1001,7 +894,6 @@
         },
         {
             "nameID": "ESPADON",
-            "imagePath": "espadon.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANDARINE",
                 "CHAMPAGNE"
@@ -1009,7 +901,6 @@
         },
         {
             "nameID": "FAIR_PLAY",
-            "imagePath": "fair_play.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POIRE_WILLIAM",
                 "CHAMPAGNE"
@@ -1017,7 +908,6 @@
         },
         {
             "nameID": "FAKIR",
-            "imagePath": "fakir.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "LIQUEUR_DE_MANGUE",
@@ -1027,7 +917,6 @@
         },
         {
             "nameID": "FALBALA",
-            "imagePath": "falbala.jpg",
             "ingredientsNameID": [
                 "BOUKHA",
                 "CURACAO_BLEU",
@@ -1036,7 +925,6 @@
         },
         {
             "nameID": "FANFARON",
-            "imagePath": "fanfaron.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_GINGEMBRE",
                 "GIN",
@@ -1046,7 +934,6 @@
         },
         {
             "nameID": "FARFADET",
-            "imagePath": "farfadet.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "MALIBU",
@@ -1055,7 +942,6 @@
         },
         {
             "nameID": "FAVELA",
-            "imagePath": "favela.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "CREME_DE_CASSIS",
@@ -1064,7 +950,6 @@
         },
         {
             "nameID": "FEU_FOLLET",
-            "imagePath": "feu_follet.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "CREME_DE_FRAMBOISE",
@@ -1073,7 +958,6 @@
         },
         {
             "nameID": "FLIBUSTIER",
-            "imagePath": "flibustier.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_VANILLE",
                 "LIQUEUR_DE_CAFE",
@@ -1082,7 +966,6 @@
         },
         {
             "nameID": "FLIRT",
-            "imagePath": "flirt.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "VODKA",
@@ -1091,7 +974,6 @@
         },
         {
             "nameID": "FOLLE_DE_CHAILLOT",
-            "imagePath": "folle_de_chaillot.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "CHAMPAGNE"
@@ -1099,7 +981,6 @@
         },
         {
             "nameID": "FOND_DE_CULOTTE",
-            "imagePath": "fond_de_culotte.jpg",
             "ingredientsNameID": [
                 "SUZE",
                 "CREME_DE_CASSIS"
@@ -1107,7 +988,6 @@
         },
         {
             "nameID": "FONDU",
-            "imagePath": "fondu.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANDARINE",
                 "GIN",
@@ -1116,7 +996,6 @@
         },
         {
             "nameID": "FORMULE_3",
-            "imagePath": "formule_3.jpg",
             "ingredientsNameID": [
                 "KIRSCH",
                 "VODKA",
@@ -1126,7 +1005,6 @@
         },
         {
             "nameID": "FORMULE_2",
-            "imagePath": "formule_2.jpg",
             "ingredientsNameID": [
                 "KIRSCH",
                 "CREME_DE_FRAMBOISE",
@@ -1135,7 +1013,6 @@
         },
         {
             "nameID": "FORMULE_1",
-            "imagePath": "formule_1.jpg",
             "ingredientsNameID": [
                 "KIRSCH",
                 "GIN",
@@ -1144,7 +1021,6 @@
         },
         {
             "nameID": "FOULIVET",
-            "imagePath": "foulivet.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "PISANG"
@@ -1152,7 +1028,6 @@
         },
         {
             "nameID": "FRANCISCO",
-            "imagePath": "francisco.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "VODKA",
@@ -1161,7 +1036,6 @@
         },
         {
             "nameID": "FRELUQUET",
-            "imagePath": "freluquet.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CREME_DE_ROSE",
@@ -1170,7 +1044,6 @@
         },
         {
             "nameID": "FRIPOUILLE",
-            "imagePath": "fripouille.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "VODKA",
@@ -1179,7 +1052,6 @@
         },
         {
             "nameID": "FRUIT_DEFENDU",
-            "imagePath": "fruit_defendu.jpg",
             "ingredientsNameID": [
                 "PISCO",
                 "LIQUEUR_DE_CAFE",
@@ -1188,7 +1060,6 @@
         },
         {
             "nameID": "FUNAMBULE",
-            "imagePath": "funambule.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_PIMENT",
@@ -1197,7 +1068,6 @@
         },
         {
             "nameID": "GAGNE_PETIT",
-            "imagePath": "gagne_petit.jpg",
             "ingredientsNameID": [
                 "ZUBROWKA",
                 "LIQUEUR_DE_PIMENT",
@@ -1206,7 +1076,6 @@
         },
         {
             "nameID": "GALEJADE",
-            "imagePath": "galejade.jpg",
             "ingredientsNameID": [
                 "RHUM_CUBAIN",
                 "LIQUEUR_DE_MARACUJA",
@@ -1215,7 +1084,6 @@
         },
         {
             "nameID": "GALERIEN",
-            "imagePath": "galerien.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "PISANG",
@@ -1226,7 +1094,6 @@
         },
         {
             "nameID": "GALIPETTE",
-            "imagePath": "galipette.jpg",
             "ingredientsNameID": [
                 "BATIDA_DE_COCO",
                 "LIQUEUR_DE_PIMENT",
@@ -1235,7 +1102,6 @@
         },
         {
             "nameID": "GALOUPIOT",
-            "imagePath": "galoupiot.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CREME_DE_MUROISE",
@@ -1245,7 +1111,6 @@
         },
         {
             "nameID": "GARGOUILLE",
-            "imagePath": "gargouille.jpg",
             "ingredientsNameID": [
                 "MALIBU",
                 "MELON"
@@ -1253,7 +1118,6 @@
         },
         {
             "nameID": "GAVROCHE",
-            "imagePath": "gavroche.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DE_FRUITS_EXOTIQUES",
@@ -1264,7 +1128,6 @@
         },
         {
             "nameID": "GIMMICK",
-            "imagePath": "gimmick.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_BANANE",
@@ -1274,7 +1137,6 @@
         },
         {
             "nameID": "GIN_FIZZ",
-            "imagePath": "gin_fizz.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CITRON",
@@ -1283,7 +1145,6 @@
         },
         {
             "nameID": "GIROUETTE",
-            "imagePath": "girouette.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANGUE",
                 "LIQUEUR_DE_LITCHI",
@@ -1292,7 +1153,6 @@
         },
         {
             "nameID": "GITAN",
-            "imagePath": "gitan.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POIRE_WILLIAM",
                 "CALVADOS",
@@ -1302,7 +1162,6 @@
         },
         {
             "nameID": "GODELUREAU",
-            "imagePath": "godelureau.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "COINTREAU",
@@ -1312,7 +1171,6 @@
         },
         {
             "nameID": "GOUGNAFIER",
-            "imagePath": "gougnafier.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "VODKA",
@@ -1321,7 +1179,6 @@
         },
         {
             "nameID": "GOUROU",
-            "imagePath": "gourou.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CREME_DE_PECHE_DE_VIGNE",
@@ -1331,7 +1188,6 @@
         },
         {
             "nameID": "GRAND_LARGE",
-            "imagePath": "grand_large.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "LIQUEUR_DE_CANNELLE",
@@ -1340,7 +1196,6 @@
         },
         {
             "nameID": "GRAND_MARNIER_TONIC",
-            "imagePath": "grand_marnier_tonic.jpg",
             "ingredientsNameID": [
                 "GRAND_MARNIER",
                 "TONIC",
@@ -1349,7 +1204,6 @@
         },
         {
             "nameID": "GRASSHOPPER",
-            "imagePath": "grasshopper.jpg",
             "ingredientsNameID": [
                 "PIPPERMINT",
                 "CREME_DE_CACAO",
@@ -1358,7 +1212,6 @@
         },
         {
             "nameID": "GRENOUILLE_DE_BENITIER",
-            "imagePath": "grenouille_de_benitier.jpg",
             "ingredientsNameID": [
                 "CHARTREUSE",
                 "CHAMPAGNE"
@@ -1366,7 +1219,6 @@
         },
         {
             "nameID": "GRI_GRI",
-            "imagePath": "gri_gri.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "AMARETTO",
@@ -1375,7 +1227,6 @@
         },
         {
             "nameID": "GRINGO",
-            "imagePath": "gringo.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "LIQUEUR_DE_CAFE",
@@ -1384,7 +1235,6 @@
         },
         {
             "nameID": "GRIPPE_SOU",
-            "imagePath": "grippe_sou.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DABRICOT",
                 "TEQUILA",
@@ -1393,7 +1243,6 @@
         },
         {
             "nameID": "GUINGUETTE",
-            "imagePath": "guinguette.jpg",
             "ingredientsNameID": [
                 "EAU_DE_VIE_DE_POIRE_WILLIAM",
                 "CREME_DE_PECHE_DE_VIGNE",
@@ -1402,7 +1251,6 @@
         },
         {
             "nameID": "HALLALI",
-            "imagePath": "hallali.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_COQUELICOT",
@@ -1411,7 +1259,6 @@
         },
         {
             "nameID": "HAS_BEEN",
-            "imagePath": "has_been.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "LIQUEUR_DE_MARACUJA",
@@ -1421,7 +1268,6 @@
         },
         {
             "nameID": "HURLUBERLU",
-            "imagePath": "hurluberlu.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "LIQUEUR_DE_VANILLE",
@@ -1430,7 +1276,6 @@
         },
         {
             "nameID": "IMPERTINENT",
-            "imagePath": "impertinent.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CREME_DE_MUROISE",
@@ -1439,7 +1284,6 @@
         },
         {
             "nameID": "INDECIS",
-            "imagePath": "indecis.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "LIQUEUR_DE_MARACUJA",
@@ -1449,7 +1293,6 @@
         },
         {
             "nameID": "INDISCRET",
-            "imagePath": "indiscret.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "COINTREAU",
@@ -1459,7 +1302,6 @@
         },
         {
             "nameID": "JACARE",
-            "imagePath": "jacare.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "TRIPLE_SEC",
@@ -1470,7 +1312,6 @@
         },
         {
             "nameID": "JACK_ROSE",
-            "imagePath": "jack_rose.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "GRENADINE",
@@ -1480,7 +1321,6 @@
         },
         {
             "nameID": "JOBARD",
-            "imagePath": "jobard.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MELON",
                 "PAPAYE"
@@ -1488,7 +1328,6 @@
         },
         {
             "nameID": "JOLIE_MOME",
-            "imagePath": "jolie_mome.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_VIOLETTE",
                 "LIQUEUR_DE_LITCHI",
@@ -1497,7 +1336,6 @@
         },
         {
             "nameID": "KAMIKAZE",
-            "imagePath": "kamikaze.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "VODKA",
@@ -1506,7 +1344,6 @@
         },
         {
             "nameID": "KHAN",
-            "imagePath": "khan.jpg",
             "ingredientsNameID": [
                 "POMMEAU",
                 "LIQUEUR_DE_MERISE",
@@ -1515,7 +1352,6 @@
         },
         {
             "nameID": "KING_ALFONSO",
-            "imagePath": "king_alfonso.jpg",
             "ingredientsNameID": [
                 "COGNAC",
                 "LIQUEUR_DE_CAFE",
@@ -1524,7 +1360,6 @@
         },
         {
             "nameID": "LAION",
-            "imagePath": "laion.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "ORANGE",
@@ -1534,7 +1369,6 @@
         },
         {
             "nameID": "LAION_CASSIS",
-            "imagePath": "laion_cassis.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CREME_DE_CASSIS"
@@ -1542,7 +1376,6 @@
         },
         {
             "nameID": "LARENJEIRA",
-            "imagePath": "larenjeira.jpg",
             "ingredientsNameID": [
                 "CACHACA",
                 "PAMPLEMOUSSE",
@@ -1552,7 +1385,6 @@
         },
         {
             "nameID": "LAZY_RIVER",
-            "imagePath": "lazy_river.jpg",
             "ingredientsNameID": [
                 "GRAND_MARNIER",
                 "CHAMPAGNE",
@@ -1561,7 +1393,6 @@
         },
         {
             "nameID": "LEA_DOUDOU",
-            "imagePath": "lea_doudou.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DE_CITRON",
@@ -1572,7 +1403,6 @@
         },
         {
             "nameID": "LIBELLULE",
-            "imagePath": "libellule.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANGUE",
                 "LIQUEUR_DE_MARACUJA",
@@ -1581,7 +1411,6 @@
         },
         {
             "nameID": "LIBERTIN",
-            "imagePath": "libertin.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "LIQUEUR_DE_MARACUJA",
@@ -1591,7 +1420,6 @@
         },
         {
             "nameID": "LOUP_DE_MER",
-            "imagePath": "loup_de_mer.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CREME_DE_FRAISE_DES_BOIS",
@@ -1601,7 +1429,6 @@
         },
         {
             "nameID": "LOUPEDADE",
-            "imagePath": "loupedade.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "COINTREAU",
@@ -1610,7 +1437,6 @@
         },
         {
             "nameID": "LOUP_GAROU",
-            "imagePath": "loup_garou.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "COGNAC",
@@ -1619,7 +1445,6 @@
         },
         {
             "nameID": "LUCIOLE",
-            "imagePath": "luciole.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "VODKA",
@@ -1628,7 +1453,6 @@
         },
         {
             "nameID": "MAEVA",
-            "imagePath": "maeva.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_VANILLE",
@@ -1637,7 +1461,6 @@
         },
         {
             "nameID": "MAI_TAI",
-            "imagePath": "mai_tai.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "RHUM",
@@ -1648,7 +1471,6 @@
         },
         {
             "nameID": "MANHATTAN",
-            "imagePath": "manhattan.jpg",
             "ingredientsNameID": [
                 "BOURBON",
                 "VERMOUTH_DRY"
@@ -1656,7 +1478,6 @@
         },
         {
             "nameID": "MARGARITA",
-            "imagePath": "margarita.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "TRIPLE_SEC",
@@ -1666,7 +1487,6 @@
         },
         {
             "nameID": "MARGOULIN",
-            "imagePath": "margoulin.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "PISANG",
@@ -1675,7 +1495,6 @@
         },
         {
             "nameID": "MARINA",
-            "imagePath": "marina.jpg",
             "ingredientsNameID": [
                 "WHISKY",
                 "LIQUEUR_DE_BANANE",
@@ -1684,7 +1503,6 @@
         },
         {
             "nameID": "MARTINI_DRY_COCKTAIL",
-            "imagePath": "martini_dry.jpg",
             "ingredientsNameID": [
                 "MARTINI_DOUX",
                 "MARTINI_DRY",
@@ -1694,7 +1512,6 @@
         },
         {
             "nameID": "MASCOTTE",
-            "imagePath": "mascotte.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MARACUJA",
                 "ANANAS",
@@ -1705,7 +1522,6 @@
         },
         {
             "nameID": "M'AS_TU_VU",
-            "imagePath": "m'as_tu_vu.jpg",
             "ingredientsNameID": [
                 "COGNAC",
                 "CHAMPAGNE",
@@ -1714,7 +1530,6 @@
         },
         {
             "nameID": "MEA_CULPA",
-            "imagePath": "mea_culpa.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "VODKA",
@@ -1723,7 +1538,6 @@
         },
         {
             "nameID": "MEK_TOUB",
-            "imagePath": "mek_toub.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "VODKA",
@@ -1732,7 +1546,6 @@
         },
         {
             "nameID": "MEXICAIN",
-            "imagePath": "mexicain.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "LIQUEUR_DE_CAFE"
@@ -1740,7 +1553,6 @@
         },
         {
             "nameID": "MIDINETTE",
-            "imagePath": "midinette.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MELON",
                 "ORANGE"
@@ -1748,7 +1560,6 @@
         },
         {
             "nameID": "MIRAGE",
-            "imagePath": "mirage.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "FRAISE",
@@ -1757,7 +1568,6 @@
         },
         {
             "nameID": "MISANTHROPE",
-            "imagePath": "misanthrope.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CREME_DE_GRIOTTE",
@@ -1767,7 +1577,6 @@
         },
         {
             "nameID": "MISS_BA",
-            "imagePath": "miss_ba.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_NOISETTE",
                 "COGNAC",
@@ -1777,7 +1586,6 @@
         },
         {
             "nameID": "MISTIGRI",
-            "imagePath": "mistigri.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_BANANE",
                 "GIN",
@@ -1786,7 +1594,6 @@
         },
         {
             "nameID": "MOHICAN",
-            "imagePath": "mohican.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "CALVADOS",
@@ -1795,7 +1602,6 @@
         },
         {
             "nameID": "MUCARA",
-            "imagePath": "mucara.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "LIQUEUR_DE_CAFE",
@@ -1805,7 +1611,6 @@
         },
         {
             "nameID": "MUTIN",
-            "imagePath": "mutin.jpg",
             "ingredientsNameID": [
                 "CREME_DE_CACAO",
                 "RHUM_VIEUX",
@@ -1814,7 +1619,6 @@
         },
         {
             "nameID": "MUSE",
-            "imagePath": "muse.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MARACUJA",
                 "ANANAS"
@@ -1822,7 +1626,6 @@
         },
         {
             "nameID": "NABAB",
-            "imagePath": "nabab.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_PIMENT",
                 "CHAMPAGNE"
@@ -1830,7 +1633,6 @@
         },
         {
             "nameID": "NEFERTITI",
-            "imagePath": "nefertiti.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "GRAND_MARNIER",
@@ -1839,7 +1641,6 @@
         },
         {
             "nameID": "NIRVANA",
-            "imagePath": "nirvana.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_MANGUE",
@@ -1849,7 +1650,6 @@
         },
         {
             "nameID": "NUNUCHE",
-            "imagePath": "nunuche.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "LIQUEUR_DE_MELON",
@@ -1859,7 +1659,6 @@
         },
         {
             "nameID": "NYMPHE",
-            "imagePath": "nymphe.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "LIQUEUR_DE_FRAISE_DES_BOIS",
@@ -1869,7 +1668,6 @@
         },
         {
             "nameID": "OISEAU_BLEU",
-            "imagePath": "oiseau_bleu.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "CURACAO_BLEU",
@@ -1878,7 +1676,6 @@
         },
         {
             "nameID": "OLIBRIUS",
-            "imagePath": "olibrius.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "LIQUEUR_DE_PIMENT",
@@ -1888,7 +1685,6 @@
         },
         {
             "nameID": "OMBRAGE",
-            "imagePath": "ombrage.jpg",
             "ingredientsNameID": [
                 "SIROP_DORGEAT",
                 "GIN",
@@ -1898,7 +1694,6 @@
         },
         {
             "nameID": "ONCLE_TOM",
-            "imagePath": "oncle_tom.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CITRON",
@@ -1907,7 +1702,6 @@
         },
         {
             "nameID": "OUBLI",
-            "imagePath": "oubli.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CREME_DE_MURE",
@@ -1917,7 +1711,6 @@
         },
         {
             "nameID": "OUED",
-            "imagePath": "oued.jpg",
             "ingredientsNameID": [
                 "BOUKHA",
                 "PAPAYE"
@@ -1925,7 +1718,6 @@
         },
         {
             "nameID": "QUISTITI",
-            "imagePath": "quistiti.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANGUE",
                 "BANANE",
@@ -1934,7 +1726,6 @@
         },
         {
             "nameID": "OULAN_BATOR",
-            "imagePath": "oulan_bator.jpg",
             "ingredientsNameID": [
                 "RHUM_CUBAIN",
                 "PISANG",
@@ -1944,7 +1735,6 @@
         },
         {
             "nameID": "PACTOLE",
-            "imagePath": "pactole.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "ORANGE"
@@ -1952,7 +1742,6 @@
         },
         {
             "nameID": "PAILLOTTE",
-            "imagePath": "paillotte.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "GRAND_MARNIER",
@@ -1962,7 +1751,6 @@
         },
         {
             "nameID": "PALTOQUET",
-            "imagePath": "paltoquet.jpg",
             "ingredientsNameID": [
                 "AMARETTO",
                 "CHAMPAGNE"
@@ -1970,7 +1758,6 @@
         },
         {
             "nameID": "PAPA_COLLINS",
-            "imagePath": "papa_collins.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CITRON",
@@ -1979,7 +1766,6 @@
         },
         {
             "nameID": "PAPOOSE",
-            "imagePath": "papoose.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "LIQUEUR_DE_KIWI",
@@ -1988,7 +1774,6 @@
         },
         {
             "nameID": "PARADISE_ABRICOT",
-            "imagePath": "paradise_abricot.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DABRICOT",
                 "GIN",
@@ -1998,7 +1783,6 @@
         },
         {
             "nameID": "PARADISE_BANANE",
-            "imagePath": "paradise_banane.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_BANANE",
                 "GIN",
@@ -2008,7 +1792,6 @@
         },
         {
             "nameID": "PARADISE_CASSIS",
-            "imagePath": "paradise_cassis.jpg",
             "ingredientsNameID": [
                 "CREME_DE_CASSIS",
                 "GIN",
@@ -2018,7 +1801,6 @@
         },
         {
             "nameID": "PARADISE_FRAISE",
-            "imagePath": "paradise_fraise.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAISE_DES_BOIS",
                 "GIN",
@@ -2028,7 +1810,6 @@
         },
         {
             "nameID": "PARADISE_FRAMBOISE",
-            "imagePath": "paradise_framboise.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "GIN",
@@ -2038,7 +1819,6 @@
         },
         {
             "nameID": "PARADISE_GRIOTTE",
-            "imagePath": "paradise_griotte.jpg",
             "ingredientsNameID": [
                 "CREME_DE_GRIOTTE",
                 "GIN",
@@ -2048,7 +1828,6 @@
         },
         {
             "nameID": "PARADISE_LITCHI",
-            "imagePath": "paradise_litchi.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "GIN",
@@ -2058,7 +1837,6 @@
         },
         {
             "nameID": "PARADISE_MANGUE",
-            "imagePath": "paradise_mangue.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANGUE",
                 "GIN",
@@ -2068,7 +1846,6 @@
         },
         {
             "nameID": "PARADISE_MANDARINE",
-            "imagePath": "paradise_mandarine.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANDARINE",
                 "GIN",
@@ -2079,7 +1856,6 @@
         },
         {
             "nameID": "PARADISE_MELON",
-            "imagePath": "paradise_melon.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MELON",
                 "GIN",
@@ -2089,7 +1865,6 @@
         },
         {
             "nameID": "PARADISE_MURE",
-            "imagePath": "paradise_mure.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MURE",
                 "GIN",
@@ -2099,7 +1874,6 @@
         },
         {
             "nameID": "PARADISE_MUROISE",
-            "imagePath": "paradise_muroise.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MUROISE",
                 "GIN",
@@ -2109,7 +1883,6 @@
         },
         {
             "nameID": "PARADISE_MYRTILLE",
-            "imagePath": "paradise_myrtille.jpg",
             "ingredientsNameID": [
                 "CREME_DE_MYRTILLE",
                 "GIN",
@@ -2119,7 +1892,6 @@
         },
         {
             "nameID": "PARADISE_PECHE",
-            "imagePath": "paradise_peche.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "GIN",
@@ -2129,7 +1901,6 @@
         },
         {
             "nameID": "PARADISE_PISANG",
-            "imagePath": "paradise_pisang.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "GIN",
@@ -2139,7 +1910,6 @@
         },
         {
             "nameID": "PARIA",
-            "imagePath": "paria.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "CREME_DE_CACAO",
@@ -2148,7 +1918,6 @@
         },
         {
             "nameID": "PARENTHESE",
-            "imagePath": "parenthese.jpg",
             "ingredientsNameID": [
                 "BATIDA_DE_COCO",
                 "PISCO",
@@ -2158,7 +1927,6 @@
         },
         {
             "nameID": "PASSE_MURAILLE",
-            "imagePath": "passe_muraille.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "CREME_DE_MYRTILLE",
@@ -2167,7 +1935,6 @@
         },
         {
             "nameID": "PATATRAC",
-            "imagePath": "patatrac.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_COQUELICOT",
@@ -2176,7 +1943,6 @@
         },
         {
             "nameID": "PECHE_KOBA",
-            "imagePath": "peche_koba.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "CHAMPAGNE"
@@ -2184,7 +1950,6 @@
         },
         {
             "nameID": "PERLIMPINPIN",
-            "imagePath": "perlimpinpin.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MANDARINE",
                 "BATIDA_DE_COCO"
@@ -2192,7 +1957,6 @@
         },
         {
             "nameID": "PETIT_CHOSE",
-            "imagePath": "petit_chose.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_BANANE",
@@ -2201,7 +1965,6 @@
         },
         {
             "nameID": "PHILTRE",
-            "imagePath": "philtre.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POMME_VERTE",
                 "LIQUEUR_DANANAS",
@@ -2210,7 +1973,6 @@
         },
         {
             "nameID": "PIERRE_VERT",
-            "imagePath": "pierre_vert.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "MARIE_BRIZARD",
@@ -2219,7 +1981,6 @@
         },
         {
             "nameID": "PIMS_COCKTAIL",
-            "imagePath": "pim's.jpg",
             "ingredientsNameID": [
                 "PIMS",
                 "CHERRY",
@@ -2228,7 +1989,6 @@
         },
         {
             "nameID": "PINA_COLADA",
-            "imagePath": "pina_colada.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "MALIBU",
@@ -2239,7 +1999,6 @@
         },
         {
             "nameID": "PINCE_SANS_RIRE",
-            "imagePath": "pince_sans_rire.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_NOISETTE",
                 "CHAMPAGNE"
@@ -2247,7 +2006,6 @@
         },
         {
             "nameID": "PINK_PUSSY",
-            "imagePath": "pink_pussy.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "CAMPARI"
@@ -2255,7 +2013,6 @@
         },
         {
             "nameID": "PIROUETTE",
-            "imagePath": "pirouette.jpg",
             "ingredientsNameID": [
                 "AMARETTO",
                 "COGNAC",
@@ -2265,7 +2022,6 @@
         },
         {
             "nameID": "PISKINHA",
-            "imagePath": "piskinha.jpg",
             "ingredientsNameID": [
                 "PISCO",
                 "CITRON_VERT",
@@ -2274,7 +2030,6 @@
         },
         {
             "nameID": "PISKITA",
-            "imagePath": "piskita.jpg",
             "ingredientsNameID": [
                 "PISCO",
                 "TRIPLE_SEC",
@@ -2284,7 +2039,6 @@
         },
         {
             "nameID": "PITCHOUNE",
-            "imagePath": "pitchoune.jpg",
             "ingredientsNameID": [
                 "RHUM_VIEUX",
                 "COINTREAU",
@@ -2293,7 +2047,6 @@
         },
         {
             "nameID": "PLANTEUR",
-            "imagePath": "planteur.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CHERRY",
@@ -2304,7 +2057,6 @@
         },
         {
             "nameID": "PLOUC",
-            "imagePath": "plouc.jpg",
             "ingredientsNameID": [
                 "PORTO",
                 "LIQUEUR_DE_MELON"
@@ -2312,7 +2064,6 @@
         },
         {
             "nameID": "POLSKA_BANANE",
-            "imagePath": "polska_banane.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_BANANE",
@@ -2321,7 +2072,6 @@
         },
         {
             "nameID": "POLTRON",
-            "imagePath": "poltron.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "GOYAVE"
@@ -2329,7 +2079,6 @@
         },
         {
             "nameID": "PONDICHERRY",
-            "imagePath": "pondicherry.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_COQUELICOT",
                 "CHAMPAGNE"
@@ -2337,7 +2086,6 @@
         },
         {
             "nameID": "PORTO_FLIP",
-            "imagePath": "porto_flip.jpg",
             "ingredientsNameID": [
                 "PORTO",
                 "JAUNE_DOEUF",
@@ -2346,7 +2094,6 @@
         },
         {
             "nameID": "POULBOT",
-            "imagePath": "poulbot.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "RHUM_CUBAIN",
@@ -2355,7 +2102,6 @@
         },
         {
             "nameID": "P'TIT_QUINQUIN",
-            "imagePath": "p'tit_quinquin.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "GRAND_MARNIER",
@@ -2364,7 +2110,6 @@
         },
         {
             "nameID": "P'TITE_SIRENE",
-            "imagePath": "p'tite_sirene.jpg",
             "ingredientsNameID": [
                 "AQUAVIT",
                 "PIPPERMINT",
@@ -2373,7 +2118,6 @@
         },
         {
             "nameID": "PUDIBOND",
-            "imagePath": "pudibond.jpg",
             "ingredientsNameID": [
                 "BATIDA_DE_COCO",
                 "LIQUEUR_DE_KIWI"
@@ -2381,7 +2125,6 @@
         },
         {
             "nameID": "PUNCH",
-            "imagePath": "punch.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CHERRY",
@@ -2390,7 +2133,6 @@
         },
         {
             "nameID": "QUI_QU'EN_GROGNE",
-            "imagePath": "qui_qu'en_grogne.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "COGNAC",
@@ -2399,7 +2141,6 @@
         },
         {
             "nameID": "RAS_LE_BOL",
-            "imagePath": "ras_le_bol.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POMME_VERTE",
                 "PAMPLEMOUSSE_ROSE"
@@ -2407,7 +2148,6 @@
         },
         {
             "nameID": "RAYA",
-            "imagePath": "raya.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_CARAMBOLE",
@@ -2416,7 +2156,6 @@
         },
         {
             "nameID": "REGAIN",
-            "imagePath": "regain.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MERISE",
                 "CHAMPAGNE"
@@ -2424,7 +2163,6 @@
         },
         {
             "nameID": "REINE_DES_CARAIBES",
-            "imagePath": "reine_des_caraibes.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "LIQUEUR_DE_BANANE",
@@ -2434,7 +2172,6 @@
         },
         {
             "nameID": "RIBOULDINGUE",
-            "imagePath": "ribouldingue.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DE_BANANE",
@@ -2443,7 +2180,6 @@
         },
         {
             "nameID": "RIFIFI",
-            "imagePath": "rififi.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "LIQUEUR_DE_POIRE_WILLIAM",
@@ -2452,7 +2188,6 @@
         },
         {
             "nameID": "RIGOLO",
-            "imagePath": "rigolo.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "MELON"
@@ -2460,7 +2195,6 @@
         },
         {
             "nameID": "RIO_GRANDE",
-            "imagePath": "rio_grande.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "TEQUILA",
@@ -2472,7 +2206,6 @@
         },
         {
             "nameID": "ROMAINE",
-            "imagePath": "romaine.jpg",
             "ingredientsNameID": [
                 "SIROP_DORGEAT",
                 "RHUM",
@@ -2482,7 +2215,6 @@
         },
         {
             "nameID": "ROND_DE_CUIR",
-            "imagePath": "rond_de_cuir.jpg",
             "ingredientsNameID": [
                 "WHISKY",
                 "AMARETTO",
@@ -2491,7 +2223,6 @@
         },
         {
             "nameID": "ROSE",
-            "imagePath": "rose.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "VERMOUTH_DRY",
@@ -2500,7 +2231,6 @@
         },
         {
             "nameID": "ROYAL_PUNCH_COCO",
-            "imagePath": "royal_punch_coco.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "MALIBU",
@@ -2510,7 +2240,6 @@
         },
         {
             "nameID": "RUSSIE_BLANCHE",
-            "imagePath": "russie_blanche.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CAFE",
                 "VODKA",
@@ -2519,7 +2248,6 @@
         },
         {
             "nameID": "RUSSIE_NOIRE",
-            "imagePath": "russie_noire.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CAFE",
                 "VODKA"
@@ -2527,7 +2255,6 @@
         },
         {
             "nameID": "SACRIPANT",
-            "imagePath": "sacripant.jpg",
             "ingredientsNameID": [
                 "AQUAVIT",
                 "LIQUEUR_DE_LITCHI",
@@ -2536,7 +2263,6 @@
         },
         {
             "nameID": "SAGOUIN",
-            "imagePath": "sagouin.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_POMME_VERTE",
@@ -2545,7 +2271,6 @@
         },
         {
             "nameID": "SALE_GOSSE",
-            "imagePath": "sale_gosse.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CHATAIGNE",
                 "CHAMPAGNE"
@@ -2553,7 +2278,6 @@
         },
         {
             "nameID": "SALTIMBANQUE",
-            "imagePath": "saltimbanque.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CACAO",
                 "EAU_DE_VIE_DE_POIRE_WILLIAM",
@@ -2562,7 +2286,6 @@
         },
         {
             "nameID": "SAN_CRISTOBAL",
-            "imagePath": "san_cristobal.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "MALIBU",
@@ -2573,7 +2296,6 @@
         },
         {
             "nameID": "SANS_GENE",
-            "imagePath": "sans_gene.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "LIQUEUR_DE_MELON",
@@ -2583,7 +2305,6 @@
         },
         {
             "nameID": "SANS_SOUCI",
-            "imagePath": "sans_souci.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CACAO",
                 "COCO"
@@ -2591,7 +2312,6 @@
         },
         {
             "nameID": "SAUDADE",
-            "imagePath": "saudade.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "BATIDA_DE_COCO",
@@ -2600,7 +2320,6 @@
         },
         {
             "nameID": "SCOUBIDOU",
-            "imagePath": "scoubidou.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "LIQUEUR_DE_MELON",
@@ -2610,7 +2329,6 @@
         },
         {
             "nameID": "SHOSHONEE",
-            "imagePath": "shoshonee.jpg",
             "ingredientsNameID": [
                 "CREME_DE_CASSIS",
                 "RHUM",
@@ -2619,7 +2337,6 @@
         },
         {
             "nameID": "SIDE_CAR",
-            "imagePath": "side_car.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "GIN",
@@ -2628,7 +2345,6 @@
         },
         {
             "nameID": "SIMPLET",
-            "imagePath": "simplet.jpg",
             "ingredientsNameID": [
                 "PISANG",
                 "ANANAS"
@@ -2636,7 +2352,6 @@
         },
         {
             "nameID": "SINGAPORE_SLING",
-            "imagePath": "singapore_sling.jpg",
             "ingredientsNameID": [
                 "GIN_CHERRY",
                 "CITRON",
@@ -2645,7 +2360,6 @@
         },
         {
             "nameID": "SINOQUE",
-            "imagePath": "sinoque.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "LIQUEUR_DE_MARACUJA",
@@ -2654,7 +2368,6 @@
         },
         {
             "nameID": "SMILING",
-            "imagePath": "smiling.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "LIQUEUR_DE_MANDARINE",
@@ -2663,7 +2376,6 @@
         },
         {
             "nameID": "SO_BRITISH",
-            "imagePath": "so_british.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CHATAIGNE",
                 "GIN",
@@ -2672,7 +2384,6 @@
         },
         {
             "nameID": "SORTILEGE",
-            "imagePath": "sortilege.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "LIQUEUR_DE_CHATAIGNE",
@@ -2681,7 +2392,6 @@
         },
         {
             "nameID": "SOUPIRANT",
-            "imagePath": "soupirant.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POMME_VERTE",
                 "EAU_DE_VIE_DE_POIRE_WILLIAM",
@@ -2692,7 +2402,6 @@
         },
         {
             "nameID": "TABARLY",
-            "imagePath": "tabarly.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CHERRY",
@@ -2701,7 +2410,6 @@
         },
         {
             "nameID": "TAJ_MAHAL",
-            "imagePath": "taj_mahal.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DE_MANGUE",
@@ -2710,7 +2418,6 @@
         },
         {
             "nameID": "TARTEMPION",
-            "imagePath": "tartempion.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CARAMEL",
                 "CREME_DE_CACAO",
@@ -2719,7 +2426,6 @@
         },
         {
             "nameID": "TEQUILA_FIZZ",
-            "imagePath": "tequila_fizz.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CITRON",
@@ -2728,7 +2434,6 @@
         },
         {
             "nameID": "TEQUILA_SUNRISE",
-            "imagePath": "tequila_sunrise.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "ORANGE",
@@ -2738,7 +2443,6 @@
         },
         {
             "nameID": "TETARD",
-            "imagePath": "tetard.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_KIWI",
                 "PAMPLEMOUSSE"
@@ -2746,7 +2450,6 @@
         },
         {
             "nameID": "TETE_A_TETE",
-            "imagePath": "tete_a_tete.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MARACUJA",
                 "PHYSALIS"
@@ -2754,7 +2457,6 @@
         },
         {
             "nameID": "TETE_DE_LINOTTE",
-            "imagePath": "tete_de_linotte.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_KIWI",
                 "LIQUEUR_DE_PASTEQUE",
@@ -2763,7 +2465,6 @@
         },
         {
             "nameID": "TEXAS",
-            "imagePath": "texas.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "PAMPLEMOUSSE",
@@ -2772,7 +2473,6 @@
         },
         {
             "nameID": "THOMASSINO",
-            "imagePath": "thomassino.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_FRAMBOISE",
                 "MEZCAL",
@@ -2781,7 +2481,6 @@
         },
         {
             "nameID": "TINTAMARRE",
-            "imagePath": "tintamarre.jpg",
             "ingredientsNameID": [
                 "ABSINTHE",
                 "LIQUEUR_DE_LITCHI",
@@ -2790,7 +2489,6 @@
         },
         {
             "nameID": "TI'PUNCH",
-            "imagePath": "ti'punch.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "CITRON_VERT",
@@ -2799,7 +2497,6 @@
         },
         {
             "nameID": "TIRE_AU_FLANC",
-            "imagePath": "tire_au_flanc.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CHATAIGNE",
                 "LIQUEUR_DE_VANILLE",
@@ -2809,7 +2506,6 @@
         },
         {
             "nameID": "TOCADE",
-            "imagePath": "tocade.jpg",
             "ingredientsNameID": [
                 "PISCO",
                 "CINZANO",
@@ -2818,7 +2514,6 @@
         },
         {
             "nameID": "TOHU_BOHU",
-            "imagePath": "tohu_bohu.jpg",
             "ingredientsNameID": [
                 "CREME_DE_PECHE_DE_VIGNE",
                 "VODKA",
@@ -2828,7 +2523,6 @@
         },
         {
             "nameID": "TOM_COLLLINS",
-            "imagePath": "tom_colllins.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CITRON",
@@ -2837,7 +2531,6 @@
         },
         {
             "nameID": "TOM_JUNIOR",
-            "imagePath": "tom_junior.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CITRON",
@@ -2846,7 +2539,6 @@
         },
         {
             "nameID": "TONKINOIS",
-            "imagePath": "tonkinois.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_LITCHI",
                 "ABRICOT",
@@ -2855,7 +2547,6 @@
         },
         {
             "nameID": "TRAINE_SAVATES",
-            "imagePath": "traine_savates.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_CACAO",
                 "LIQUEUR_DE_BANANE",
@@ -2865,7 +2556,6 @@
         },
         {
             "nameID": "TRAIT_D'UNION",
-            "imagePath": "trait_d'union.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_VANILLE",
                 "CAFE",
@@ -2874,7 +2564,6 @@
         },
         {
             "nameID": "TRALALA",
-            "imagePath": "tralala.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_NOISETTE",
                 "POMME",
@@ -2883,7 +2572,6 @@
         },
         {
             "nameID": "TRAQUENARD",
-            "imagePath": "traquenard.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "LIQUEUR_DE_MARACUJA",
@@ -2893,7 +2581,6 @@
         },
         {
             "nameID": "TREMOLO",
-            "imagePath": "tremolo.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_GINGEMBRE",
                 "CHAMPAGNE"
@@ -2901,7 +2588,6 @@
         },
         {
             "nameID": "333",
-            "imagePath": "333.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "CALVADOS",
@@ -2910,7 +2596,6 @@
         },
         {
             "nameID": "TROLL",
-            "imagePath": "troll.jpg",
             "ingredientsNameID": [
                 "AQUAVIT",
                 "CITRON",
@@ -2919,7 +2604,6 @@
         },
         {
             "nameID": "TROUBADOUR",
-            "imagePath": "troubadour.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POIRE_WILLIAM",
                 "CALVADOS",
@@ -2928,7 +2612,6 @@
         },
         {
             "nameID": "TROUBLE_FETE",
-            "imagePath": "trouble_fete.jpg",
             "ingredientsNameID": [
                 "MEZCAL",
                 "PISANG",
@@ -2937,7 +2620,6 @@
         },
         {
             "nameID": "TRUBLION",
-            "imagePath": "trublion.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "POMME_VERTE"
@@ -2945,7 +2627,6 @@
         },
         {
             "nameID": "TYPHON",
-            "imagePath": "typhon.jpg",
             "ingredientsNameID": [
                 "EAU_DE_VIE_DE_POIRE_WILLIAM",
                 "CREME_DE_PECHE_DE_VIGNE",
@@ -2954,7 +2635,6 @@
         },
         {
             "nameID": "UPPERCUT",
-            "imagePath": "uppercut.jpg",
             "ingredientsNameID": [
                 "CALVADOS",
                 "CHAMPAGNE",
@@ -2963,7 +2643,6 @@
         },
         {
             "nameID": "VAGABOND",
-            "imagePath": "vagabond.jpg",
             "ingredientsNameID": [
                 "CREME_DE_FRAMBOISE",
                 "LIQUEUR_DE_POMME_VERTE",
@@ -2973,7 +2652,6 @@
         },
         {
             "nameID": "VAGUE_A_L'AME",
-            "imagePath": "vague_a_l'ame.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "LIQUEUR_DE_MERISE",
@@ -2982,7 +2660,6 @@
         },
         {
             "nameID": "VAHINE",
-            "imagePath": "vahine.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "LIQUEUR_DANANAS",
@@ -2991,7 +2668,6 @@
         },
         {
             "nameID": "VA_NU_PIED",
-            "imagePath": "va_nu_pied.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_FRUITS_EXOTIQUES",
                 "LIQUEUR_DE_CITRON",
@@ -3000,7 +2676,6 @@
         },
         {
             "nameID": "VEAU_QUI_TETE",
-            "imagePath": "veau_qui_tete.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_POMME_VERTE",
                 "CALVADOS",
@@ -3011,7 +2686,6 @@
         },
         {
             "nameID": "VENDETTA",
-            "imagePath": "vendetta.jpg",
             "ingredientsNameID": [
                 "BAILEYS",
                 "CALVADOS",
@@ -3020,7 +2694,6 @@
         },
         {
             "nameID": "VERT_GALANT",
-            "imagePath": "vert_galant.jpg",
             "ingredientsNameID": [
                 "RHUM",
                 "PISANG",
@@ -3029,7 +2702,6 @@
         },
         {
             "nameID": "VIKING",
-            "imagePath": "viking.jpg",
             "ingredientsNameID": [
                 "LIQUEUR_DE_MELON",
                 "CALVADOS",
@@ -3038,7 +2710,6 @@
         },
         {
             "nameID": "VODKA_LEMON",
-            "imagePath": "vodka_lemon.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CITRON",
@@ -3047,7 +2718,6 @@
         },
         {
             "nameID": "VODKA_ORANGE",
-            "imagePath": "vodka_orange.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "ORANGE",
@@ -3056,7 +2726,6 @@
         },
         {
             "nameID": "WHISKY_SOUR",
-            "imagePath": "whisky_sour.jpg",
             "ingredientsNameID": [
                 "WHISKY",
                 "CITRON",
@@ -3065,7 +2734,6 @@
         },
         {
             "nameID": "WHITE_LADY",
-            "imagePath": "white_lady.jpg",
             "ingredientsNameID": [
                 "COINTREAU",
                 "COGNAC",
@@ -3074,7 +2742,6 @@
         },
         {
             "nameID": "YOYO_VERDE",
-            "imagePath": "yoyo_verde.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "CURACAO_BLEU",
@@ -3084,7 +2751,6 @@
         },
         {
             "nameID": "YUCATAN",
-            "imagePath": "yucatan.jpg",
             "ingredientsNameID": [
                 "TEQUILA",
                 "PISANG",
@@ -3094,7 +2760,6 @@
         },
         {
             "nameID": "ZAZOU",
-            "imagePath": "zazou.jpg",
             "ingredientsNameID": [
                 "CREME_DE_GRIOTTE",
                 "CHAMPAGNE",
@@ -3103,7 +2768,6 @@
         },
         {
             "nameID": "ZEBULON",
-            "imagePath": "zebulon.jpg",
             "ingredientsNameID": [
                 "VODKA",
                 "CREME_DE_FRAISE_DES_BOIS",
@@ -3113,7 +2777,6 @@
         },
         {
             "nameID": "ZEPHYR",
-            "imagePath": "zephyr.jpg",
             "ingredientsNameID": [
                 "GIN",
                 "CREME_DE_FRAMBOISE",

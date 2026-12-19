@@ -64,7 +64,7 @@ internal sealed class MemoryFavoriteStore : IFavoriteCocktailStore
 
 internal sealed class EmptyImageLoader : ICocktailImageLoader
 {
-    public Task<Bitmap?> LoadAsync(string imagePath, CancellationToken cancellationToken)
+    public Task<Bitmap?> LoadAsync(string cocktailId, CancellationToken cancellationToken)
     {
         return Task.FromResult<Bitmap?>(null);
     }

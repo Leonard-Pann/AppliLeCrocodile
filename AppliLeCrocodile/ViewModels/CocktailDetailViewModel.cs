@@ -1,3 +1,4 @@
+using System.Net.Http;
 using Avalonia.Media.Imaging;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -37,6 +38,15 @@ public sealed partial class CocktailDetailViewModel : ViewModelBase, IDisposable
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(HasNoImage))]
     private Bitmap? image;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(HasNoImage))]
+    private bool isLoadingImage;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(HasNoImage))]
+    [NotifyPropertyChangedFor(nameof(HasImageError))]
+    private string imageErrorMessage = string.Empty;
 
     [ObservableProperty]
     private string errorMessage = string.Empty;
@@ -122,7 +132,9 @@ public sealed partial class CocktailDetailViewModel : ViewModelBase, IDisposable
 
     public string ReviewActionText => HasOwnReview ? "Modifier son commentaire" : "Ajouter un commentaire";
 
-    public bool HasNoImage => Image is null;
+    public bool HasNoImage => Image is null && !IsLoadingImage && !HasImageError;
+
+    public bool HasImageError => ImageErrorMessage.Length > 0;
 
     public string FavoriteActionText => IsFavorite ? "Retirer des favoris" : "Ajouter aux favoris";
 
@@ -299,11 +311,19 @@ public sealed partial class CocktailDetailViewModel : ViewModelBase, IDisposable
         }
     }
 
+    [RelayCommand]
     public async Task LoadImageAsync()
     {
+        if (isDisposed || IsLoadingImage || Image is not null)
+        {
+            return;
+        }
+
+        IsLoadingImage = true;
+        ImageErrorMessage = string.Empty;
         try
         {
-            Bitmap? loadedImage = await imageLoader.LoadAsync(Cocktail.ImagePath, lifetime.Token);
+            Bitmap? loadedImage = await imageLoader.LoadAsync(Cocktail.NameId, lifetime.Token);
             if (isDisposed)
             {
                 loadedImage?.Dispose();
@@ -315,12 +335,18 @@ public sealed partial class CocktailDetailViewModel : ViewModelBase, IDisposable
         catch (OperationCanceledException) when (isDisposed)
         {
         }
-        catch (Exception)
+        catch (Exception exception)
         {
             if (!isDisposed)
             {
-                ErrorMessage = "La photo de ce cocktail est indisponible.";
+                ImageErrorMessage = exception is HttpRequestException or OperationCanceledException
+                    ? "Un problème réseau empêche le chargement de la photo."
+                    : "Impossible d’afficher la photo de ce cocktail.";
             }
+        }
+        finally
+        {
+            IsLoadingImage = false;
         }
     }
 

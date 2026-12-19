@@ -6,6 +6,9 @@
         <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
     <ItemGroup>
+        <PackageReference Include="Avalonia.Headless" />
+        <PackageReference Include="Avalonia.Skia" />
+        <AvaloniaResource Include="Images\**" />
         <ProjectReference Include="../AppliLeCrocodile/AppliLeCrocodile.csproj" />
         <Content Include="../AppliLeCrocodile/Assets/Save/**/*.json" Link="Assets/Save/%(RecursiveDir)%(Filename)%(Extension)"
                  CopyToOutputDirectory="PreserveNewest" />

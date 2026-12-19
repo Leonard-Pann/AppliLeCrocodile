@@ -237,6 +237,7 @@ internal static class Program
         Check(!detail.HasReviewComposer && detail.SubmissionStatus.Contains("enregistré", StringComparison.Ordinal)
             && reviews.PageRequests == previousPageRequests + 2, "A successful submission refreshes the cocktail detail.");
         detail.CloseCommand.Execute(null);
+        assertions += await CocktailImageTests.RunAsync().ConfigureAwait(false);
         Console.WriteLine($"Passed {assertions} checks.");
     }
 
